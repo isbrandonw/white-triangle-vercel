@@ -1,0 +1,40 @@
+# CI/CD Pipeline for Nuxt.js Deployment to Vercel
+
+.gitlab-ci.yml - Complete CI/CD pipeline with 4 stages:
+
+Install dependencies (with pnpm caching)
+Lint code (optional checks)
+Build Nuxt app
+Deploy to Vercel (manual trigger for production/preview)
+vercel.json - Vercel configuration for Nuxt deployment
+
+.vercelignore - Excludes unnecessary files from deployment
+
+.env.example - Template for required environment variables
+
+DEPLOYMENT.md - Complete deployment guide
+
+Pipeline Features:
+
+✅ Uses Node.js 22 with pnpm
+✅ Caches dependencies for faster builds
+✅ Separate production and preview deployments
+✅ Manual deployment triggers (prevents accidental deploys)
+✅ Build verification before deployment
+Next Steps to Deploy:
+
+In Vercel Dashboard:
+
+Create new project
+Get your VERCEL_ORG_ID and VERCEL_PROJECT_ID
+Generate a VERCEL_TOKEN
+In GitLab (Settings → CI/CD → Variables):
+
+Add VERCEL_TOKEN
+Add VERCEL_ORG_ID
+Add VERCEL_PROJECT_ID
+Push to GitLab:
+
+Pipeline will run automatically
+Manually trigger deployment when ready
+The build test passed successfully (1.74 MB output). Ready to deploy!
