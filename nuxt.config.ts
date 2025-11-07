@@ -27,6 +27,8 @@ export default defineNuxtConfig({
   },
 
   colorMode: {
+    preference: 'dark',
+    fallback: 'dark',
     storageKey: 'american-story-color-mode',
     classSuffix: '',
   },

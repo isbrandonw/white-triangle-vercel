@@ -6,7 +6,9 @@
 	// Features to add to the dev container. More info: https://containers.dev/features.
 	"features": {},
 	// Use 'forwardPorts' to make a list of ports inside the container available locally.
-	"forwardPorts": ["3000"],
+	"forwardPorts": [
+		"3000"
+	],
 	// Use 'postCreateCommand' to run commands after the container is created.
 	"postCreateCommand": "pnpm install && pnpm dev",
 	// Configure tool-specific properties.
@@ -16,25 +18,34 @@
 		},
 		"vscode": {
 			"extensions": [
-				"Nuxt.mdc",
-				"amazonwebservices.codewhisperer-for-command-line-companion",
-				"michelemelluso.code-beautifier",
-				"WallabyJs.console-ninja",
-				"google.gemini-cli-vscode-ide-companion",
-				"google.geminicodeassist",
-				"formulahendry.docker-explorer",
-				"formulahendry.docker-extension-pack",
-				"henriiik.docker-linter",
-				"ms-azuretools.vscode-docker",
-				"p1c2u.docker-compose",
-				"ms-azuretools.vscode-containers",
-				"ms-vscode-remote.remote-containers",
-				"bierner.markdown-preview-github-styles",
+				// Vue & Nuxt
 				"Vue.volar",
+				"Vue.vscode-typescript-vue-plugin",
+				"Nuxt.mdc",
+				
+				// Styling
 				"bradlc.vscode-tailwindcss",
 				"esbenp.prettier-vscode",
+				
+				// Icons & UI
 				"antfu.iconify",
-				"ms-vscode-remote.remote-ssh"
+				
+				// Git & Version Control
+				"codezombiech.gitignore",
+				
+				// Markdown
+				"bierner.markdown-preview-github-styles",
+				
+				// Docker (optional - can be removed if not needed)
+				"ms-azuretools.vscode-docker",
+				
+				// Auto-close/rename tags
+				"formulahendry.auto-close-tag",
+				"formulahendry.auto-rename-tag",
+				
+				// Remote development
+				"ms-vscode-remote.remote-ssh",
+				"ms-vscode-remote.remote-containers"
 			]
 		}
 	}

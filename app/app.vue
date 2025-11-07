@@ -1,5 +1,5 @@
 <template>
-  <div class="min-h-screen flex items-center justify-center bg-background">
+  <div class="dark min-h-screen flex items-center justify-center bg-background">
     <div class="container max-w-4xl px-4">
       <div class="text-center space-y-8 fade-in">
         <div class="space-y-4">
@@ -30,3 +30,10 @@
     </div>
   </div>
 </template>
+
+<script setup lang="ts">
+// Force dark mode on mount
+if (process.client) {
+  document.documentElement.classList.add('dark')
+}
+</script>
