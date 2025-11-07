@@ -1,0 +1,39 @@
+// https://nuxt.com/docs/api/configuration/nuxt-config
+export default defineNuxtConfig({
+  compatibilityDate: '2024-11-01',
+  devtools: { enabled: true },
+
+  future: {
+    compatibilityVersion: 4,
+  },
+
+  modules: [
+    '@nuxtjs/tailwindcss',
+    '@nuxtjs/color-mode',
+    'motion-v/nuxt',
+    '@vueuse/nuxt',
+    '@nuxt/fonts',
+  ],
+
+  imports: {
+    imports: [{
+      from: 'tailwind-variants',
+      name: 'tv',
+    }, {
+      from: 'tailwind-variants',
+      name: 'VariantProps',
+      type: true,
+    }],
+  },
+
+  colorMode: {
+    storageKey: 'american-story-color-mode',
+    classSuffix: '',
+  },
+
+  vite: {
+    server: {
+      allowedHosts: ['.gitpod.dev'],
+    },
+  },
+})
