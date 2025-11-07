@@ -8,7 +8,6 @@ export default defineNuxtConfig({
   },
 
   modules: [
-    '@nuxtjs/tailwindcss',
     '@nuxtjs/color-mode',
     'motion-v/nuxt',
     '@vueuse/nuxt',
@@ -24,6 +23,15 @@ export default defineNuxtConfig({
       name: 'VariantProps',
       type: true,
     }],
+  },
+
+  css: ['/workspaces/american-story/assets/css/tailwind.css'],
+
+  postcss: {
+    plugins: {
+      tailwindcss: {},
+      autoprefixer: {},
+    },
   },
 
   colorMode: {
