@@ -32,8 +32,8 @@
 </template>
 
 <script setup lang="ts">
-// Force dark mode on mount
-if (process.client) {
-  document.documentElement.classList.add('dark')
-}
+const colorMode = useColorMode()
+
+// Ensure dark mode is always set (enforced by color-mode module config)
+colorMode.preference = 'dark'
 </script>
