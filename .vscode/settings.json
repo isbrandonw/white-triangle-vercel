@@ -31,10 +31,16 @@
   ],
   "volar.takeOverMode.enabled": true,
   "typescript.tsdk": "node_modules/typescript/lib",
+  "typescript.enablePromptUseWorkspaceTsdk": true,
   "vue.inlayHints.missingProps": true,
   "vue.inlayHints.inlineHandlerLeading": true,
   "vue.inlayHints.optionsWrapper": true,
   "vue.server.hybridMode": true,
+  "vue.autoInsert.dotValue": true,
+  "vue.autoInsert.parentheses": true,
+  "vue.autoInsert.bracketSpacing": true,
+  "vue.complete.casing.props": "autoKebab",
+  "vue.complete.casing.tags": "autoPascal",
   "editor.codeActionsOnSave": {
     "source.fixAll.eslint": "explicit"
   }

@@ -1,6 +1,6 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
-  compatibilityDate: '2024-11-01',
+  compatibilityDate: "2024-11-01",
   devtools: { enabled: true },
 
   future: {
@@ -8,24 +8,41 @@ export default defineNuxtConfig({
   },
 
   modules: [
-    '@nuxtjs/color-mode',
-    'motion-v/nuxt',
-    '@vueuse/nuxt',
-    '@nuxt/fonts',
+    "@nuxtjs/color-mode",
+    "motion-v/nuxt",
+    "@vueuse/nuxt",
+    "@nuxt/fonts",
   ],
 
-  imports: {
-    imports: [{
-      from: 'tailwind-variants',
-      name: 'tv',
-    }, {
-      from: 'tailwind-variants',
-      name: 'VariantProps',
-      type: true,
-    }],
+  components: {
+    dirs: [
+      {
+        path: "~/components/Ui",
+        prefix: "Ui",
+        global: true,
+      },
+      {
+        path: "~/components",
+        global: true,
+      },
+    ],
   },
 
-  css: ['/workspaces/american-story/assets/css/tailwind.css'],
+  imports: {
+    imports: [
+      {
+        from: "tailwind-variants",
+        name: "tv",
+      },
+      {
+        from: "tailwind-variants",
+        name: "VariantProps",
+        type: true,
+      },
+    ],
+  },
+
+  css: ["~/assets/css/tailwind.css"],
 
   postcss: {
     plugins: {
@@ -35,15 +52,15 @@ export default defineNuxtConfig({
   },
 
   colorMode: {
-    preference: 'dark',
-    fallback: 'dark',
-    storageKey: 'american-story-color-mode',
-    classSuffix: '',
+    preference: "dark",
+    fallback: "dark",
+    storageKey: "american-story-color-mode",
+    classSuffix: "",
   },
 
   vite: {
     server: {
-      allowedHosts: ['.gitpod.dev'],
+      allowedHosts: [".gitpod.dev"],
     },
   },
-})
+});

@@ -23,17 +23,17 @@
       <!-- Centered header -->
       <div class="text-center">
         <Motion as="p" :variants="childVariant" class="mb-3 font-semibold text-primary">
-          Our blog
+          Welcome to
         </Motion>
         <Motion
           as="h1"
           :variants="childVariant"
           class="mb-4 text-4xl font-semibold lg:mb-6 lg:text-5xl"
         >
-          The latest writings from our team
+          White Triangle
         </Motion>
         <Motion as="p" :variants="childVariant" class="text-lg text-muted-foreground lg:text-xl">
-          The latest industry news, interviews, technologies, and resources.
+          A collection of articles, tutorials, and insights on design, development, and more.
         </Motion>
       </div>
 
@@ -66,7 +66,7 @@
             </h2>
           </NuxtLink>
           <p class="text-sm md:text-base">
-            Tools and trends change, but good design is timeless. Learn how to quickly develop an
+            Tools and trends change, but good design is timeless. Learn how to quickly develop an~
             "eye" for design.
           </p>
           <p class="mt-5 text-sm">Written by</p>
@@ -80,11 +80,14 @@
             </div>
           </NuxtLink>
           <div class="mt-5 flex flex-wrap items-center gap-2">
-            <template v-for="t in ['Design', 'Research', 'Presentation']" :key="t">
-              <UiBadge class="border-white px-3 py-1 text-sm text-white" variant="outline">{{
-                t
-              }}</UiBadge>
-            </template>
+            <UiBadge 
+              v-for="t in ['Design', 'Research', 'Presentation']" 
+              :key="t"
+              class="border-white px-3 py-1 text-sm text-white" 
+              variant="outline"
+            >
+              {{ t }}
+            </UiBadge>
           </div>
         </div>
       </Motion>
