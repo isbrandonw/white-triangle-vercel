@@ -1,0 +1,78 @@
+Summary,Issue Type,Priority,Epic Name,Description,Labels,Story Points
+"Phase 1: Foundation & Content Structure",Epic,High,Foundation & Content Structure,"Foundation setup including content management, routing, and layout system. Timeline: 1-2 weeks","foundation",13
+"Add Nuxt Content module for MDC/Markdown support",Story,High,Foundation & Content Structure,"Install and configure @nuxt/content module to enable markdown-based content management","content,setup",3
+"Create content directory structure",Story,High,Foundation & Content Structure,"Set up content/blog/ and content/pages/ directories with proper organization","content,structure",2
+"Define frontmatter schema for blog posts",Story,High,Foundation & Content Structure,"Create schema for title, date, author, tags, description, image fields","content,schema",2
+"Create sample blog posts",Story,High,Foundation & Content Structure,"Write 3-5 sample blog articles to test content system","content",5
+"Create app/pages/ directory for file-based routing",Story,High,Foundation & Content Structure,"Set up Nuxt pages directory to enable file-based routing","routing,setup",1
+"Build index page",Story,High,Foundation & Content Structure,"Create pages/index.vue for landing/home page","frontend,pages",5
+"Build blog listing page",Story,High,Foundation & Content Structure,"Create pages/blog/index.vue for blog post listing","frontend,pages",5
+"Build blog post page",Story,High,Foundation & Content Structure,"Create pages/blog/[slug].vue for individual blog posts","frontend,pages",8
+"Build about page",Story,High,Foundation & Content Structure,"Create pages/about.vue","frontend,pages",3
+"Add 404 error page",Story,Medium,Foundation & Content Structure,"Create custom 404 error page","frontend,pages",2
+"Create default layout",Story,High,Foundation & Content Structure,"Build layouts/default.vue with header and footer slots","frontend,layout",3
+"Build navigation header component",Story,High,Foundation & Content Structure,"Create responsive navigation header","frontend,components",5
+"Build footer component",Story,High,Foundation & Content Structure,"Create footer with links and copyright","frontend,components",3
+"Implement mobile-responsive navigation",Story,High,Foundation & Content Structure,"Add hamburger menu and mobile navigation","frontend,mobile",5
+"Phase 2: Blog Functionality",Epic,High,Blog Functionality,"Core blog features including listing, filtering, search, and author system. Timeline: 1-2 weeks","blog",21
+"Implement blog post listing with pagination",Story,High,Blog Functionality,"Add pagination to blog listing page","frontend,blog",5
+"Add category/tag filtering",Story,High,Blog Functionality,"Enable filtering blog posts by categories and tags","frontend,blog",5
+"Build search functionality",Story,High,Blog Functionality,"Implement client-side or Algolia search","frontend,blog,search",8
+"Add reading time calculation",Story,Medium,Blog Functionality,"Calculate and display estimated reading time","frontend,blog",2
+"Implement related posts section",Story,Medium,Blog Functionality,"Show related posts based on tags/categories","frontend,blog",3
+"Add social sharing buttons",Story,Medium,Blog Functionality,"Add Twitter, LinkedIn, Facebook share buttons","frontend,blog",3
+"Create prose component for article content",Story,High,Blog Functionality,"Build component for rendering markdown content","frontend,components",3
+"Build table of contents component",Story,Medium,Blog Functionality,"Auto-generate TOC from article headings","frontend,components",5
+"Add code syntax highlighting",Story,High,Blog Functionality,"Integrate Shiki or Prism for code highlighting","frontend,content",3
+"Create callout/alert components",Story,Medium,Blog Functionality,"Build info, warning, error callout components","frontend,components",3
+"Build image gallery component",Story,Low,Blog Functionality,"Create image gallery/lightbox component","frontend,components",5
+"Create author data structure",Story,High,Blog Functionality,"Define author schema and data files","content,structure",2
+"Build author bio component",Story,Medium,Blog Functionality,"Create author bio card component","frontend,components",3
+"Add author page",Story,Medium,Blog Functionality,"Create pages/author/[slug].vue","frontend,pages",5
+"Implement multi-author support",Story,Medium,Blog Functionality,"Enable multiple authors per post","content,blog",3
+"Phase 3: Enhanced UX",Epic,Medium,Enhanced UX,"Navigation improvements, SEO, performance, and animations. Timeline: 1 week","ux",13
+"Add breadcrumb navigation",Story,Medium,Enhanced UX,"Implement breadcrumb component","frontend,components",3
+"Implement tag cloud/tag listing page",Story,Medium,Enhanced UX,"Create tag cloud and tag listing page","frontend,pages",3
+"Build archive page by date",Story,Low,Enhanced UX,"Create archive page organized by date","frontend,pages",3
+"Add back to top button",Story,Low,Enhanced UX,"Implement smooth scroll to top button","frontend,ux",2
+"Create sitemap generation",Story,High,Enhanced UX,"Configure automatic sitemap.xml generation","seo",2
+"Configure meta tags and Open Graph",Story,High,Enhanced UX,"Add proper meta tags for SEO and social sharing","seo",3
+"Add JSON-LD structured data",Story,High,Enhanced UX,"Implement structured data for articles","seo",3
+"Implement image optimization",Story,High,Enhanced UX,"Configure @nuxt/image for optimization","performance",3
+"Add RSS feed generation",Story,Medium,Enhanced UX,"Generate RSS feed for blog posts","seo",3
+"Configure robots.txt",Story,Medium,Enhanced UX,"Set up robots.txt file","seo",1
+"Add page transitions",Story,Medium,Enhanced UX,"Implement smooth page transitions","frontend,ux",3
+"Implement scroll-based animations",Story,Low,Enhanced UX,"Add animations triggered by scroll","frontend,ux",3
+"Add loading states",Story,Medium,Enhanced UX,"Create loading indicators","frontend,ux",2
+"Create skeleton loaders",Story,Medium,Enhanced UX,"Build skeleton loading components","frontend,components",3
+"Add micro-interactions",Story,Low,Enhanced UX,"Add subtle hover and click animations","frontend,ux",2
+"Phase 4: Advanced Features",Epic,Low,Advanced Features,"Engagement features, content enhancements, and analytics. Timeline: 2-3 weeks","advanced",21
+"Add newsletter subscription",Story,Medium,Advanced Features,"Integrate Mailchimp or ConvertKit","frontend,integration",5
+"Implement comment system",Story,Medium,Advanced Features,"Add Giscus or Disqus comments","frontend,integration",5
+"Add view counter",Story,Low,Advanced Features,"Track and display article views","frontend,analytics",3
+"Build bookmark/save functionality",Story,Low,Advanced Features,"Enable users to bookmark articles","frontend,feature",5
+"Add print-friendly styles",Story,Low,Advanced Features,"Create print stylesheet","frontend,css",2
+"Add video embed support",Story,Medium,Advanced Features,"Support YouTube, Vimeo embeds","content,feature",3
+"Create interactive code playgrounds",Story,Low,Advanced Features,"Add CodeSandbox or StackBlitz embeds","content,feature",5
+"Build comparison tables",Story,Low,Advanced Features,"Create comparison table component","frontend,components",3
+"Add timeline components",Story,Low,Advanced Features,"Build timeline visualization component","frontend,components",3
+"Implement content series/collections",Story,Medium,Advanced Features,"Group related articles into series","content,feature",5
+"Integrate analytics",Story,High,Advanced Features,"Add Plausible or Umami analytics","analytics,integration",3
+"Add error tracking",Story,High,Advanced Features,"Integrate Sentry for error monitoring","monitoring,integration",3
+"Implement performance monitoring",Story,Medium,Advanced Features,"Add performance tracking","monitoring,performance",3
+"Create admin dashboard",Story,Low,Advanced Features,"Build optional admin interface","frontend,admin",13
+"Phase 5: Polish & Launch",Epic,High,Polish & Launch,"Testing, documentation, and launch preparation. Timeline: 1 week","launch",8
+"Cross-browser testing",Task,High,Polish & Launch,"Test on Chrome, Firefox, Safari, Edge","testing,qa",3
+"Mobile responsiveness testing",Task,High,Polish & Launch,"Test on various mobile devices","testing,qa,mobile",3
+"Accessibility audit",Task,High,Polish & Launch,"WCAG 2.1 compliance check","testing,qa,a11y",5
+"Performance testing",Task,High,Polish & Launch,"Run Lighthouse audits","testing,qa,performance",2
+"Content review",Task,High,Polish & Launch,"Review all content for accuracy","content,qa",3
+"Update README with setup instructions",Task,High,Polish & Launch,"Document setup and installation","documentation",2
+"Document content creation workflow",Task,High,Polish & Launch,"Create guide for adding new content","documentation",2
+"Create contributor guide",Task,Medium,Polish & Launch,"Write contribution guidelines","documentation",2
+"Add deployment documentation",Task,High,Polish & Launch,"Document deployment process","documentation,deployment",2
+"Configure production environment variables",Task,High,Polish & Launch,"Set up production env vars","deployment,config",1
+"Set up custom domain",Task,High,Polish & Launch,"Configure custom domain on Vercel","deployment,config",2
+"Configure CDN/caching",Task,High,Polish & Launch,"Optimize CDN and caching strategy","deployment,performance",3
+"Create backup strategy",Task,Medium,Polish & Launch,"Plan content backup process","deployment,ops",2
+"Plan content calendar",Task,Medium,Polish & Launch,"Create editorial calendar","content,planning",2

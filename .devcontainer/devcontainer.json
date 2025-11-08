@@ -18,37 +18,30 @@
 		},
 		"vscode": {
 			"extensions": [
-				// Vue & Nuxt
 				"Vue.volar",
 				"Vue.vscode-typescript-vue-plugin",
 				"Nuxt.mdc",
-				
-				// Styling
 				"bradlc.vscode-tailwindcss",
 				"esbenp.prettier-vscode",
-				
-				// Icons & UI
 				"antfu.iconify",
-				
-				// Git & Version Control
 				"codezombiech.gitignore",
-				
-				// Markdown
 				"bierner.markdown-preview-github-styles",
-				
-				// Docker (optional - can be removed if not needed)
 				"ms-azuretools.vscode-docker",
-				
-				// Auto-close/rename tags
 				"formulahendry.auto-close-tag",
 				"formulahendry.auto-rename-tag",
-				
-				// Remote development
 				"ms-vscode-remote.remote-ssh",
-				"ms-vscode-remote.remote-containers"
+				"ms-vscode-remote.remote-containers",
+				"znck.vue",
+				"eamodio.gitlens",
+				"octref.vetur",
+				"dariofuzinato.vue-peek",
+				"shenjiaolong.vue-helper",
+				"Wscats.vue",
+				"hollowtree.vue-snippets"
 			]
 		}
-	}
+	},
+	"runArgs": ["--network=host"],
 	// Uncomment to connect as root instead. More info: https://aka.ms/dev-containers-non-root.
 	// "remoteUser": "root"
 }
