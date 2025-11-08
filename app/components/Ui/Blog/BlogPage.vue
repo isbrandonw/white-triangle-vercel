@@ -134,7 +134,7 @@
         <!-- Sidebar -->
         <Motion :variants="childVariant" class="col-span-full bg-background lg:col-span-4">
           <div class="sticky top-5">
-            <UiVeeInput placeholder="Search" icon="lucide:search" />
+            <UiInput placeholder="Search" type="search" />
 
             <p class="mt-5 font-semibold text-primary md:text-sm">Blog categories</p>
             <ul class="mt-5 flex flex-col gap-5 pl-2 font-medium md:text-sm">

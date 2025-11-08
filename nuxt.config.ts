@@ -12,6 +12,7 @@ export default defineNuxtConfig({
     "motion-v/nuxt",
     "@vueuse/nuxt",
     "@nuxt/fonts",
+    "@nuxt/icon",
   ],
 
   components: {
