@@ -13,6 +13,7 @@ export default defineNuxtConfig({
     "@vueuse/nuxt",
     "@nuxt/fonts",
     "@nuxt/icon",
+    "@nuxtjs/mdc",
   ],
 
   components: {

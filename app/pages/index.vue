@@ -1,5 +1,7 @@
+<script setup>
+navigateTo('/blog')
+</script>
+
 <template>
-  <div>
-    <UiBlogPage />
-  </div>
+  <div></div>
 </template>
