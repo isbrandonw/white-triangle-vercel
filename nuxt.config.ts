@@ -14,6 +14,7 @@ export default defineNuxtConfig({
     "@nuxt/fonts",
     "@nuxt/icon",
     "@nuxtjs/mdc",
+    "@nuxt/content",
   ],
 
   components: {
@@ -63,6 +64,14 @@ export default defineNuxtConfig({
   vite: {
     server: {
       allowedHosts: [".gitpod.dev"],
+    },
+  },
+  content: {
+    markdown: {
+      remarkPlugins: [],
+      rehypePlugins: [],
+      // allow MDC-flavored markdown blocks
+      // nuxt/content will parse standard Markdown; MDC code fences already used in repo
     },
   },
 });

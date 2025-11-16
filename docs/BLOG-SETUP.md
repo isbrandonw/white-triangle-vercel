@@ -38,6 +38,33 @@ app/
    - `getArticles()` - Returns all articles
    - `getArticleBySlug(slug)` - Returns specific article
 
+### New: File-based content with `content/` (optional)
+
+This project now supports adding markdown files under the `app/content/blog/` directory. When markdown files exist there, the site will prefer them over the legacy `app/data/blog-articles.ts` array.
+
+- Add files like `app/content/blog/my-article.md` with YAML frontmatter and markdown body.
+- The `useBlog()` composable will load those files (using Vite's glob imports) and expose the same API as before (`getArticles`, `getArticleBySlug`).
+- Existing pages continue to work without changes; adding files is optional and non-breaking.
+
+Example frontmatter:
+
+```yaml
+---
+title: "My Article Title"
+description: "Short description"
+date: 2025-11-16
+author: "Your Name"
+image: "https://example.com/image.jpg"
+categories:
+   - Design
+   - Development
+readTime: "5 mins"
+featured: false
+---
+
+Markdown content here...
+```
+
 ## Adding a New Article
 
 Edit `app/data/blog-articles.ts` and add:
