@@ -2,17 +2,21 @@
 // Simple frontmatter validator for markdown files in app/content/blog
 // Checks for required keys: title, date, author, image
 
-const fs = require("fs");
-const path = require("path");
+import fs from "fs";
+import path from "path";
+import { fileURLToPath } from "url";
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
 
 const required = ["title", "date", "author", "image"];
 const blogDir = path.join(__dirname, "..", "app", "content", "blog");
 
 function getFrontmatter(text) {
-  const m = text.match(/^---\n([\s\S]*?)\n---/);
+  const m = text.match(/^---\r?\n([\s\S]*?)\r?\n---/);
   if (!m) return null;
   const fm = {};
-  const lines = m[1].split(/\n/);
+  const lines = m[1].split(/\r?\n/);
   let currentKey = null;
   let inArray = false;
   for (let line of lines) {
