@@ -5,19 +5,21 @@
   "scripts": {
     "build": "nuxt build",
     "dev": "nuxt dev",
+    "check:frontmatter": "node ./scripts/check-frontmatter.js",
     "generate": "nuxt generate",
     "preview": "nuxt preview",
     "postinstall": "nuxt prepare",
-    "clean": "rm -rf node_modules/ .nuxt/ .output/ pnpm-lock.yaml"
+    "clean": "rm -rf node_modules/ .nuxt/ .output/ pnpm-lock.yaml && pnpm install"
   },
   "dependencies": {
+    "@nuxt/content": "^2.13.4",
     "@nuxt/fonts": "^0.11.4",
     "@nuxt/icon": "^1.15.0",
     "@nuxtjs/color-mode": "^3.5.2",
     "@nuxtjs/mdc": "^0.18.2",
     "@vueuse/nuxt": "^14.0.0",
     "motion-v": "^1.7.4",
-    "nuxt": "^3.15.0",
+    "nuxt": "^3.20.1",
     "reka-ui": "^2.6.0",
     "tailwind-variants": "^3.1.1",
     "vue": "latest"
@@ -29,12 +31,12 @@
     "@tailwindcss/aspect-ratio": "^0.4.2",
     "@tailwindcss/forms": "^0.5.10",
     "@tailwindcss/typography": "^0.5.19",
-    "autoprefixer": "^10.4.21",
+    "autoprefixer": "^10.4.22",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "postcss": "^8.5.6",
     "radix-vue": "^1.9.17",
-    "tailwind-merge": "^3.3.1",
+    "tailwind-merge": "^3.4.0",
     "tailwindcss": "^3.4.18",
     "typescript": "^5.9.3"
   },
