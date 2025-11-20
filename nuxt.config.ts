@@ -74,4 +74,17 @@ export default defineNuxtConfig({
       // nuxt/content will parse standard Markdown; MDC code fences already used in repo
     },
   },
+
+  runtimeConfig: {
+    // Private keys (server-side only)
+    linearApiKey: process.env.LINEAR_API_KEY || '',
+    jiraBaseUrl: process.env.JIRA_BASE_URL || '',
+    jiraEmail: process.env.JIRA_EMAIL || '',
+    jiraApiToken: process.env.JIRA_API_TOKEN || '',
+    jiraProjectKey: process.env.JIRA_PROJECT_KEY || '',
+    confluenceBaseUrl: process.env.CONFLUENCE_BASE_URL || '',
+    confluenceEmail: process.env.CONFLUENCE_EMAIL || '',
+    confluenceApiToken: process.env.CONFLUENCE_API_TOKEN || '',
+    confluenceSpaceKey: process.env.CONFLUENCE_SPACE_KEY || '',
+  },
 });
