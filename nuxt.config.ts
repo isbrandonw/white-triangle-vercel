@@ -15,6 +15,7 @@ export default defineNuxtConfig({
     "@nuxt/icon",
     "@nuxtjs/mdc",
     "@nuxt/content",
+    "@vee-validate/nuxt"
   ],
 
   components: {
@@ -57,7 +58,7 @@ export default defineNuxtConfig({
   colorMode: {
     preference: "dark",
     fallback: "dark",
-    storageKey: "american-story-color-mode",
+    storageKey: "ona-color-mode",
     classSuffix: "",
   },
 

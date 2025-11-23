@@ -23,27 +23,28 @@
           <div class="flex items-center gap-2">
             <NuxtLink 
               to="/" 
-              class="relative px-4 py-2 text-sm font-medium text-muted-foreground transition-all duration-300 hover:text-foreground rounded-lg hover:bg-accent/50"
+              class="group relative px-4 py-2 text-sm font-medium text-muted-foreground transition-all duration-300 hover:text-foreground rounded-lg"
             >
               <span class="relative z-10">Home</span>
-              <span class="absolute inset-0 rounded-lg bg-gradient-to-r from-primary/0 via-primary/5 to-primary/0 opacity-0 transition-opacity duration-300 hover:opacity-100"></span>
+              <span class="absolute inset-0 rounded-lg bg-gradient-to-r from-primary/10 via-primary/20 to-primary/10 opacity-0 transition-opacity duration-300 group-hover:opacity-100"></span>
             </NuxtLink>
             
             <NuxtLink 
               to="/about" 
-              class="relative px-4 py-2 text-sm font-medium text-muted-foreground transition-all duration-300 hover:text-foreground rounded-lg hover:bg-accent/50"
+              class="group relative px-4 py-2 text-sm font-medium text-muted-foreground transition-all duration-300 hover:text-foreground rounded-lg"
             >
               <span class="relative z-10">About</span>
-              <span class="absolute inset-0 rounded-lg bg-gradient-to-r from-primary/0 via-primary/5 to-primary/0 opacity-0 transition-opacity duration-300 hover:opacity-100"></span>
+              <span class="absolute inset-0 rounded-lg bg-gradient-to-r from-primary/10 via-primary/20 to-primary/10 opacity-0 transition-opacity duration-300 group-hover:opacity-100"></span>
             </NuxtLink>
 
             <!-- CTA Button -->
             <UiButton 
-              variant="default" 
+              to="/contact"
+              variant="default"
               size="sm" 
               class="ml-2 shadow-lg shadow-primary/20 hover:shadow-primary/30 transition-shadow duration-300"
             >
-              Get Started
+              Contact Me
             </UiButton>
           </div>
         </nav>
@@ -69,7 +70,7 @@
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
                   </svg>
                 </div>
-                <span class="font-bold text-foreground">White Triangle</span>
+                <span class="font-bold text-foreground">ONA</span>
               </div>
               <p class="text-sm text-muted-foreground leading-relaxed">
                 Modern. Simple. Minimalist. Creating elegant digital experiences.
@@ -119,7 +120,7 @@
           <!-- Footer Bottom -->
           <div class="pt-8 border-t border-border/40 flex flex-col md:flex-row items-center justify-between gap-4">
             <p class="text-sm text-muted-foreground">
-              &copy; 2025 White Triangle. All rights reserved.
+              &copy; 2025 ONA. All rights reserved.
             </p>
             <div class="flex items-center gap-4">
               <a href="#" class="text-muted-foreground hover:text-foreground transition-colors">

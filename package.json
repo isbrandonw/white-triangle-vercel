@@ -1,5 +1,5 @@
 {
-  "name": "american-story",
+  "name": "ona",
   "private": true,
   "type": "module",
   "scripts": {
@@ -17,12 +17,15 @@
     "@nuxt/icon": "^1.15.0",
     "@nuxtjs/color-mode": "^3.5.2",
     "@nuxtjs/mdc": "^0.18.2",
+    "@vee-validate/nuxt": "^4.15.1",
+    "@vee-validate/zod": "^4.15.1",
     "@vueuse/nuxt": "^14.0.0",
     "motion-v": "^1.7.4",
     "nuxt": "^3.20.1",
     "reka-ui": "^2.6.0",
     "tailwind-variants": "^3.1.1",
-    "vue": "latest"
+    "vue": "latest",
+    "zod": "^4.1.12"
   },
   "devDependencies": {
     "@iconify/vue": "^5.0.0",
@@ -31,6 +34,7 @@
     "@tailwindcss/aspect-ratio": "^0.4.2",
     "@tailwindcss/forms": "^0.5.10",
     "@tailwindcss/typography": "^0.5.19",
+    "@types/node": "^20.11.1",
     "autoprefixer": "^10.4.22",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",

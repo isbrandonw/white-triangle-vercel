@@ -12,26 +12,48 @@ export interface BlogArticle {
   readTime: string;
   featured: boolean;
   content: string;
+  order?: number; // optional numeric ordering field from frontmatter
+}
+
+// Define a typed shape for frontmatter to avoid usage of `any`
+export interface Frontmatter {
+  slug?: string;
+  title?: string;
+  description?: string;
+  date?: string;
+  author?: string;
+  authorImage?: string;
+  image?: string;
+  categories?: string[];
+  readTime?: string;
+  featured?: boolean;
+  order?: number;
+  [key: string]: string | boolean | number | string[] | undefined;
 }
 
 export const useBlog = () => {
   // Parse YAML-like frontmatter from a raw markdown string
-  const parseFrontmatter = (content: string) => {
+  const parseFrontmatter = (content: string): Frontmatter => {
     const frontmatterRegex = /^---\n([\s\S]*?)\n---/;
     const match = content.match(frontmatterRegex);
 
     if (!match) return {};
 
     const frontmatterText = match[1];
-    const frontmatter: any = {};
+    type ParsedValue = string | boolean | number | string[] | undefined;
+    const frontmatter: Record<string, ParsedValue> = {};
 
     const lines = (frontmatterText || "").split("\n");
     let currentKey = "";
     let inArray = false;
 
     for (const line of lines) {
-      if (line.trim().startsWith("-") && inArray) {
-        frontmatter[currentKey].push(line.trim().substring(1).trim());
+      // Only push list items when we have a valid currentKey and an array initialized
+      if (currentKey && line.trim().startsWith("-") && inArray) {
+        const arr = frontmatter[currentKey] as string[] | undefined;
+        if (Array.isArray(arr)) {
+          arr.push(line.trim().substring(1).trim());
+        }
       } else if (line.includes(":")) {
         const parts = line.split(":");
         const key = parts[0] || "";
@@ -40,22 +62,31 @@ export const useBlog = () => {
 
         if (value === "") {
           inArray = true;
-          frontmatter[currentKey] = [];
+          frontmatter[currentKey] = [] as string[];
         } else {
           inArray = false;
           // Remove quotes if present
-          frontmatter[currentKey] = value.replace(/^['"]|['"]$/g, "");
+          let parsedValue: any = value.replace(/^['"]|['"]$/g, "");
 
           // Convert boolean strings
-          if (frontmatter[currentKey] === "true")
-            frontmatter[currentKey] = true;
-          if (frontmatter[currentKey] === "false")
-            frontmatter[currentKey] = false;
+          if (parsedValue === "true") parsedValue = true;
+          if (parsedValue === "false") parsedValue = false;
+
+          // Convert numeric strings to numbers when appropriate
+          if (
+            typeof parsedValue === "string" &&
+            /^[-+]?\d+(?:\.\d+)?$/.test(parsedValue)
+          ) {
+            // integer or float
+            parsedValue = Number(parsedValue);
+          }
+
+          frontmatter[currentKey] = parsedValue as ParsedValue;
         }
       }
     }
 
-    return frontmatter;
+    return frontmatter as Frontmatter;
   };
 
   const stripFrontmatter = (content: string) => {
@@ -95,16 +126,30 @@ export const useBlog = () => {
           readTime: (fm.readTime as string) || "",
           featured: (fm.featured as boolean) || false,
           content: body,
+          order: typeof fm.order === "number" ? fm.order : undefined,
         };
 
         return article;
       })
     );
 
-    // Sort newest first
-    return results.sort(
-      (a, b) => new Date(b.date).getTime() - new Date(a.date).getTime()
-    );
+    return results.sort((a, b) => {
+      // Both have order -> ascending numeric
+      if (a.order != null && b.order != null) {
+        if (a.order !== b.order) return a.order - b.order;
+        // if equal, fall through to next checks
+      }
+
+      // If only one has an explicit order, that one comes first
+      if (a.order != null && b.order == null) return -1;
+      if (a.order == null && b.order != null) return 1;
+
+      // featured first
+      if (a.featured !== b.featured) return a.featured ? -1 : 1;
+
+      // newest first by date
+      return new Date(b.date).getTime() - new Date(a.date).getTime();
+    });
   };
 
   const getArticles = async (): Promise<BlogArticle[]> => {
