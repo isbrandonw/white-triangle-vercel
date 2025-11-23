@@ -15,7 +15,7 @@
               </svg>
             </div>
             <span class="bg-gradient-to-r from-foreground to-foreground/70 bg-clip-text text-transparent transition-all duration-300 group-hover:from-primary group-hover:to-foreground">
-              White Triangle
+              ❤️ White Triangle
             </span>
           </NuxtLink>
 
@@ -70,7 +70,7 @@
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
                   </svg>
                 </div>
-                <span class="font-bold text-foreground">ONA</span>
+                <span class="font-bold text-foreground">WHITE TRIANGLE ❤️</span>
               </div>
               <p class="text-sm text-muted-foreground leading-relaxed">
                 Modern. Simple. Minimalist. Creating elegant digital experiences.

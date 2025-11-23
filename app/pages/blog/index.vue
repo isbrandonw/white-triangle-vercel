@@ -29,10 +29,12 @@
           White Triangle
         </Motion>
         <Motion as="p" :variants="childVariant" class="text-lg text-muted-foreground lg:text-xl">
-          A collection of articles, tutorials, and insights on design, development, and more.
+          Exploring the intersection of design, code, and creativity.
         </Motion>
       </div>
-
+      <div class="flex justify-center">
+        <Hero1 />
+      </div>
       <!-- Featured blog image - Desktop -->
       <Motion
         v-if="featuredArticle"
@@ -262,8 +264,10 @@
     let filtered = regularArticles.value;
 
     if (selectedCategory.value) {
-      filtered = filtered.filter((article) =>
-        article.categories?.includes(selectedCategory.value)
+      // When a category is selected, include all articles (featured + regular)
+      // so categories that only contain featured posts still show results.
+      filtered = (articles.value || []).filter((article) =>
+        article.categories?.includes(selectedCategory.value as string)
       );
     }
 
