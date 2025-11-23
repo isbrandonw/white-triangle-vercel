@@ -2,6 +2,30 @@
 import { breakpointsTailwind } from "@vueuse/core";
 import { stagger } from "motion-v";
 import type { MotionProps } from "motion-v";
+import type { DefineComponent } from "vue";
+
+// Import the Vee input component used in the template so the tag is recognized
+import _UiVeeInput from "../../components/Ui/Vee/Input.vue";
+
+// Explicit props typing for UiVeeInput component
+interface UiVeeInputProps {
+  label?: string;
+  labelHint?: string;
+  icon?: string;
+  trailingIcon?: string;
+  hint?: string;
+  disabled?: boolean;
+  modelValue?: string;
+  name?: string;
+  id?: string;
+  rules?: any;
+  validateOnMount?: boolean;
+  type?: string;
+  placeholder?: string;
+  required?: boolean;
+}
+
+const UiVeeInput = _UiVeeInput as unknown as DefineComponent<UiVeeInputProps>;
 
 const COMPANY_NAME = "isBrandon";
 
@@ -72,7 +96,7 @@ const childVariant: MotionProps["variants"] = {
 
         <form class="mt-8 flex flex-col gap-3 lg:mt-12 lg:flex-row lg:items-center">
           <Motion :variants="childVariant" class="w-full lg:w-[50%]">
-            <ui-vee-input
+            <UiVeeInput
                 icon="lucide:mail"
                 required
                 placeholder="Enter your email"
