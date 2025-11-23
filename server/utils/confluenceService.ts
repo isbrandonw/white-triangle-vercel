@@ -213,14 +213,15 @@ export class ConfluenceService {
    * Escape HTML special characters
    */
   private escapeHtml(text: string): string {
-    const map: Record<string, string> = {
+    const map = {
       '&': '&amp;',
       '<': '&lt;',
       '>': '&gt;',
       '"': '&quot;',
       "'": '&#039;',
-    };
-    return text.replace(/[&<>"']/g, char => map[char]);
+    } as const;
+
+    return text.replace(/[&<>"']/g, (char) => map[char as keyof typeof map]);
   }
 
   /**
@@ -245,9 +246,18 @@ export class ConfluenceService {
  * Create a Confluence service instance
  */
 export function createConfluenceService(
-  baseUrl: string,
-  email: string,
-  apiToken: string
+  baseUrl: string | undefined,
+  email: string | undefined,
+  apiToken: string | undefined
 ): ConfluenceService {
+  // Fail fast with a clear message if required config is missing.
+  if (!baseUrl || !email || !apiToken) {
+    throw new Error(
+      'Missing Confluence configuration: baseUrl, email and apiToken are required (createConfluenceService)'
+    );
+  }
+
+  // After the guard, TypeScript narrows the types to `string`, so it's safe to pass them
+  // into the ConfluenceService constructor (prevents Buffer.from(undefined)).
   return new ConfluenceService(baseUrl, email, apiToken);
 }
