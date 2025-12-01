@@ -4,6 +4,7 @@ export default defineNuxtConfig({
 
   future: {
     compatibilityVersion: 4,
+    compatibilityDate: '2025-12-01',
   },
 
   modules: [
