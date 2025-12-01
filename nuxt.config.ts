@@ -1,6 +1,5 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
-  compatibilityDate: "2024-11-01",
   devtools: { enabled: true },
 
   future: {
@@ -15,7 +14,7 @@ export default defineNuxtConfig({
     "@nuxt/icon",
     "@nuxtjs/mdc",
     "@nuxt/content",
-    "@vee-validate/nuxt"
+    "@vee-validate/nuxt",
   ],
 
   components: {
@@ -78,14 +77,14 @@ export default defineNuxtConfig({
 
   runtimeConfig: {
     // Private keys (server-side only)
-    linearApiKey: process.env.LINEAR_API_KEY || '',
-    jiraBaseUrl: process.env.JIRA_BASE_URL || '',
-    jiraEmail: process.env.JIRA_EMAIL || '',
-    jiraApiToken: process.env.JIRA_API_TOKEN || '',
-    jiraProjectKey: process.env.JIRA_PROJECT_KEY || '',
-    confluenceBaseUrl: process.env.CONFLUENCE_BASE_URL || '',
-    confluenceEmail: process.env.CONFLUENCE_EMAIL || '',
-    confluenceApiToken: process.env.CONFLUENCE_API_TOKEN || '',
-    confluenceSpaceKey: process.env.CONFLUENCE_SPACE_KEY || '',
+    linearApiKey: process.env.LINEAR_API_KEY || "",
+    jiraBaseUrl: process.env.JIRA_BASE_URL || "",
+    jiraEmail: process.env.JIRA_EMAIL || "",
+    jiraApiToken: process.env.JIRA_API_TOKEN || "",
+    jiraProjectKey: process.env.JIRA_PROJECT_KEY || "",
+    confluenceBaseUrl: process.env.CONFLUENCE_BASE_URL || "",
+    confluenceEmail: process.env.CONFLUENCE_EMAIL || "",
+    confluenceApiToken: process.env.CONFLUENCE_API_TOKEN || "",
+    confluenceSpaceKey: process.env.CONFLUENCE_SPACE_KEY || "",
   },
 });

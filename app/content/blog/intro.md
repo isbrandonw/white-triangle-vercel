@@ -1,13 +1,13 @@
 ---
 slug: introduction
-title: whoami?
-description: Introduce the project.
+title: Introduction | whoami?
+description: Welcome to the white triangle project.
 date: 2025-11-23
 author: Brandon West
 authorImage: /images/isBrandon-logo.png
 image: /images/man-alone-leans.png
 categories:
-  - About
+  - Introduction
 readTime: "3 min"
 featured: true
 ---
@@ -25,18 +25,20 @@ This post explains the project goals, who maintains it, and how to get started l
 ## Tech stack
 
 - TypeScript
-- JavaScript
-- Vue
-- npm
+- Vue 3 + Nuxt 3
+- Nuxt Content (file-based markdown)
+- Tailwind CSS
+- ui-thing components
 
 ## Quick start
 
 ```bash
 # install deps
-npm install
+pnpm install
 
 # run dev server
-npm run dev
+pnpm dev
 
 # run tests
-npm test
+pnpm test
+```

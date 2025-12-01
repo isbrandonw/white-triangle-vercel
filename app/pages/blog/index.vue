@@ -17,21 +17,24 @@
   >
     <UiContainer class="py-16 lg:py-24">
       <!-- Centered header -->
-      <div class="text-center">
+      <!-- <div class="text-center">
         <Motion as="p" :variants="childVariant" class="mb-3 font-semibold text-primary">
-          Welcome to
+          Welcome ❤️
         </Motion>
         <Motion
           as="h1"
           :variants="childVariant"
           class="mb-4 text-4xl font-semibold lg:mb-6 lg:text-5xl"
         >
-          White Triangle
+          White Triangle Project:
         </Motion>
         <Motion as="p" :variants="childVariant" class="text-lg text-muted-foreground lg:text-xl">
-          Exploring the intersection of design, code, and creativity.
+          Exploring research, code, and creativity to expand our knowledge garden.
         </Motion>
-      </div>
+      </div> -->
+      <UiContainer>
+        
+      </UiContainer>
       <div class="flex justify-center">
         <Hero1 />
       </div>
