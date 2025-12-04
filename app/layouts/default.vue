@@ -158,9 +158,14 @@
         </div>
       </UiContainer>
     </footer>
+    
+    <!-- Vercel Speed Insights -->
+    <SpeedInsights />
   </div>
 </template>
 
 <script lang="ts" setup>
+import { SpeedInsights } from '@vercel/speed-insights/vue'
+
 // Layout logic can be added here if needed
 </script>
